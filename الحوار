@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>موقعي الشخصي</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#111,#222);
+    color:white;
+    text-align:center;
+}
+
+header{
+    background:black;
+    padding:20px;
+    font-size:25px;
+}
+
+section{
+    padding:40px;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:20px;
+    background:lime;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:orange;
+    transform:scale(1.1);
+}
+
+footer{
+    background:black;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 مرحبا بكم في موقعي 🔥
+</header>
+
+<section>
+<h2>من أنا؟</h2>
+<p>أنا مبرمج أتعلم صناعة المواقع 💻</p>
+
+<button onclick="alert('شكرا لزيارتك!')">اضغط هنا</button>
+</section>
+
+<section>
+<h2>مشاريعي</h2>
+<p>قريبا سأضيف ألعاب ومواقع رائعة 🎮</p>
+</section>
+
+<footer>
+© 2026 جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
